@@ -12,7 +12,8 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Mihaila_Cristina_ActivitateDAM2026">
+        android:theme="@style/Theme.Mihaila_Cristina_ActivitateDAM2026"
+        android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -40,6 +41,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".WebViewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".MeteoActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

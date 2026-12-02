@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/meniu_introducere"
+        android:title="@string/introducere_date"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/meniu_introducere_ai"
+        android:title="@string/introducere_date_ai"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/meniu_lista"
+        android:title="@string/afiseaza_lista_computere"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/meniu_imagini"
+        android:title="@string/imagini_calculatoare"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/meniu_meteo"
+        android:title="@string/meteo"
+        app:showAsAction="never" />
+</menu>

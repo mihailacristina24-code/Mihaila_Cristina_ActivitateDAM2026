@@ -8,6 +8,11 @@
     <string name="afiseaza_lista_computere">Afiseaza lista computere</string>
     <string name="niciun_computer_adaugat_inca">Niciun computer adaugat inca.</string>
     <string name="imagini_calculatoare">Imagini calculatoare</string>
+    <string name="meteo">Meteo</string>
+    <string name="numele_orasului">Numele Orasului</string>
+    <string name="cauta">Cauta</string>
+    <string name="titlu_meniu">Computere</string>
+
 
     <string-array name="procesoare">
         <item>Intel Core i3</item>
@@ -15,5 +20,10 @@
         <item>Intel Core i7</item>
         <item>AMD Ryzen 5</item>
         <item>AMD Ryzen 7</item>
+    </string-array>
+
+    <string-array name="zile_array">
+        <item>1 zi</item>
+        <item>5 zile</item>
     </string-array>
 </resources>
