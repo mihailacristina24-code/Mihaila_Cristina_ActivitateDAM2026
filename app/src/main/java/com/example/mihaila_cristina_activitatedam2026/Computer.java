@@ -3,11 +3,17 @@ package com.example.mihaila_cristina_activitatedam2026;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/**
- * Obiect din realitate: Computer (contine literele M si C din Mihaila Cristina).
- */
+import androidx.room.ColumnInfo;
+import androidx.room.Entity;
+import androidx.room.Ignore;
+import androidx.room.PrimaryKey;
+
+@Entity(tableName="computere")
 public class Computer implements Parcelable {
 
+    @PrimaryKey(autoGenerate = true)
+    private int id;
+    @ColumnInfo(name = "marca")
     private String marca;
     private String procesor;
     private double pret;
@@ -19,7 +25,8 @@ public class Computer implements Parcelable {
     public Computer() {
     }
 
-    public Computer(String marca, String procesor, double pret, String tip, boolean areGarantie, float rating, boolean areSsd) {
+    @Ignore
+    Computer(String marca, String procesor, double pret, String tip, boolean areGarantie, float rating, boolean areSsd) {
         this.marca = marca;
         this.procesor = procesor;
         this.pret = pret;
@@ -30,7 +37,9 @@ public class Computer implements Parcelable {
     }
 
     //reconstruim un obiect computer folosind datele citite dintr-un parcel(colet)
+    @Ignore
     protected Computer(Parcel in) {
+        id = in.readInt();
         marca = in.readString();
         procesor = in.readString();
         pret = in.readDouble();
@@ -42,6 +51,7 @@ public class Computer implements Parcelable {
 
     @Override
     public void writeToParcel(Parcel dest, int flags) {
+        dest.writeInt(id);
         dest.writeString(marca);
         dest.writeString(procesor);
         dest.writeDouble(pret);
@@ -67,6 +77,8 @@ public class Computer implements Parcelable {
             return new Computer[size];
         }
     };
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
 
     public String getMarca() { return marca; }
     public void setMarca(String marca) { this.marca = marca; }

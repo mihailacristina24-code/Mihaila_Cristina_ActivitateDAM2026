@@ -102,6 +102,9 @@ public class IntroducereDateAI extends AppCompatActivity {
         Computer computer = new Computer(marca, procesor, pret, tip,
                 garantieCB.isChecked(), ratingBar.getRating(), ssdSwitch.isChecked());
 
+        long idNou = ComputerDatabase.getInstance(this).computerDao().insert(computer);
+        computer.setId((int) idNou);
+
         Toast.makeText(this, "Obiectul Computer a fost creat!", Toast.LENGTH_SHORT).show();
 
         Intent it = new Intent();

@@ -187,6 +187,9 @@ public class IntroducereDate extends AppCompatActivity {
                     ssd
             );
 
+            long idNou = ComputerDatabase.getInstance(this).computerDao().insert(computer);
+            computer.setId((int) idNou);
+
             Toast.makeText(this,
                     "Computer adăugat cu succes!",
                     Toast.LENGTH_SHORT).show();

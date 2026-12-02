@@ -12,6 +12,12 @@
     <string name="numele_orasului">Numele Orasului</string>
     <string name="cauta">Cauta</string>
     <string name="titlu_meniu">Computere</string>
+    <string name="lista_computere">Lista computere</string>
+    <string name="caut_dup_marc">Caută după marcă</string>
+    <string name="caut">Caută</string>
+    <string name="toate">Toate</string>
+    <string name="lt_3000"><![CDATA[< 3000]]></string>
+    <string name="terge_tot">Șterge tot</string>
 
 
     <string-array name="procesoare">

@@ -9,8 +9,45 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Lista computere"
+        android:text="@string/lista_computere"
         android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/cautaMarcaET"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/caut_dup_marc" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/butonCauta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/caut" />
+        <Button
+            android:id="@+id/butonToate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/toate" />
+        <Button
+            android:id="@+id/butonSubPret"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lt_3000" />
+        <Button
+            android:id="@+id/butonStergeTot"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/terge_tot" />
+    </LinearLayout>
 
     <ListView
         android:id="@+id/listViewComputere"
